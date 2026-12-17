@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Seatmate",
+    "description": "Seatmate pins any DSH session in the right sidebar as your 'seatmate'. Click 'Seatmate' in the conversation header, then choose any regular session in the 'Current seatmate' picker or '＋ New blank side session'. With 'Bring along' on, the pinned session stays in the right sidebar while you switch main sessions. Seatmate causes model requests (usage and cost apply; messages go to your configured model provider). New blank sessions inherit the current main session's working directory and DSH's default tools. Turning the plugin off removes the entry and pinned sidebar; existing sessions remain stored locally.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <!-- Self-contained feature illustration for Seatmate: a main conversation with a pinned session in the right sidebar. No text. -->
+  <rect x="16" y="16" width="608" height="268" rx="28" fill="#17414D"/>
+  <!-- main conversation panel -->
+  <rect x="38" y="48" width="356" height="216" rx="18" fill="#0F2F38" stroke="#2E6C79" stroke-width="1.5"/>
+  <rect x="58" y="68" width="118" height="11" rx="5.5" fill="#6DA6B2"/>
+  <circle cx="348" cy="73" r="4" fill="#3D7A86"/>
+  <circle cx="360" cy="73" r="4" fill="#2E6C79"/>
+  <circle cx="372" cy="73" r="4" fill="#2E6C79"/>
+  <rect x="58" y="102" width="194" height="30" rx="12" fill="#245461"/>
+  <rect x="58" y="144" width="142" height="30" rx="12" fill="#245461"/>
+  <rect x="160" y="190" width="212" height="42" rx="14" fill="#DDF0F2"/>
+  <rect x="180" y="204" width="140" height="6" rx="3" fill="#7FAAB2"/>
+  <rect x="180" y="216" width="104" height="6" rx="3" fill="#A5C9CE"/>
+  <!-- pinned right-sidebar session panel -->
+  <rect x="414" y="36" width="192" height="228" rx="20" fill="#EAF5F6"/>
+  <!-- selector row -->
+  <rect x="428" y="50" width="106" height="28" rx="8" fill="#CFE5E8"/>
+  <path d="M520 62l4 4 4-4" stroke="#2B5C68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="548" y="56" width="36" height="16" rx="8" fill="#2B6A76"/>
+  <circle cx="575" cy="64" r="6" fill="#EAF5F6"/>
+  <!-- conversation bubbles inside pinned panel -->
+  <rect x="468" y="96" width="118" height="34" rx="12" fill="#3D7A86"/>
+  <rect x="484" y="109" width="84" height="6" rx="3" fill="#BFE2E6"/>
+  <rect x="432" y="142" width="144" height="40" rx="12" fill="#FFFFFF" stroke="#B7D8DC" stroke-width="1.2"/>
+  <rect x="448" y="156" width="104" height="6" rx="3" fill="#9BBFC4"/>
+  <rect x="448" y="168" width="70" height="6" rx="3" fill="#B8D4D8"/>
+  <rect x="482" y="196" width="104" height="32" rx="12" fill="#3D7A86"/>
+  <rect x="498" y="209" width="70" height="6" rx="3" fill="#BFE2E6"/>
+  <!-- small pinned marker -->
+  <circle cx="598" cy="176" r="10" fill="#2B6A76"/>
+  <path d="M593.5 176l3 3 6-6" stroke="#EAF5F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

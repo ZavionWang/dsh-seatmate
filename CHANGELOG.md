@@ -1,0 +1,15 @@
+# Changelog · dsh-seatmate
+
+## 0.2.0-rc.6 — 2026-12-17
+
+### Initial public-ready candidate
+
+- Standalone DSH plugin named **`dsh-seatmate`** (display name **Seatmate** / 中文「同桌」): pin any regular DSH session in the right sidebar, switch pinned sessions in place, create a new blank side session, follow main sessions, or stay put via the follow switch; manual close is remembered per main session.
+- Package identity: `dsh-seatmate`, repository `https://github.com/ZavionWang/dsh-seatmate`, loader id `dsh-seatmate`, Tab type `dsh-seatmate/companion`, resource address `dsh-resource://dsh-seatmate-side/current`, Host route `POST /api/dsh-seatmate/companion/create`, error code `dsh-seatmate/no-pinned`, localStorage key `dsh-seatmate:companion:v1`.
+- UI: Seatmate pill in the conversation header, 「当前同桌 / Current seatmate」 picker, 「换会话也带上 / Bring along」 and 「换会话先不带 / Stay put」 follow switch, small armchair tab glyph + `Seatmate` label, localized Chinese and English labels, blank untitled pinned session shown as 「新同桌 / New seatmate」.
+- Bilingual README: `README.md` (简体中文, default) and `README.en.md` (English), with top language links; both ship in the package.
+- README illustrations: three original, self-contained vector mockups (`overview.svg`, `quick-start.svg`, `follow-close.svg`) using only fictional placeholder sessions A/B/C; bilingual alt text and captions live in the two READMEs.
+- README intro: replaced the old “today a work session, tomorrow a companion” line with a short playful use-case list (double-chat, pair development, two jobs, slacking off, split persona, ADHD speedrun, token burn) plus a serious note about reference material beside the main discussion.
+- Fixed input reliability on duplicate session mounts: DSH keeps one shared `SessionInputShell` / Lexical editor per SessionBinding, so mounting the same session as both main conversation and right-side Seatmate made two composers fight over one editor (text appeared only on the surface; typing/sending was intermittent and coupled to the main session's running state). When Current seatmate equals the mounted main session, Seatmate now shows an explanatory notice + picker and does **not** mount a second `conversation.content`; pinning any different session keeps the normal two-sidebar composer. Different sessions remain independent even while one side is running.
+- Agent awareness: Host plugin registers an always-on system-prompt section (`plugin:dsh-seatmate:guidance`, order 9500) explaining the exact UI steps, labels and same-session limit, and asks the agent to mention Seatmate once on its first user-facing reply of a new conversation (not repeated if already mentioned) without claiming UI actions it cannot perform. A runtime skill `seatmate` (source `runtime`, provider `dsh-seatmate`) is registered for on-demand details when the skill catalog is available. Verified live after profile recompose: the console skill catalog listed `seatmate` and the guidance entered the session's prompt context.
+- Zero dependencies, zero build, zero install scripts. Tests: 18/18.
