@@ -45,6 +45,16 @@ Requires **DSH Web `0.3.0-rc.2`** (`engines.dsh: ^0.3.0-rc.2`).
 
 Verified in the real DSH Web UI on Windows 11 + Microsoft Edge: switching an existing session in place, auto-follow across main sessions, manual close and header reopen, the follow toggle, creating a blank side session, light/dark themes, the English UI, and Plugins list/detail rendering. An isolated clean profile under a temporary `DSH_HOME` was tested with `dsh plugin add/remove`: `dump-config` listed `dsh-seatmate` after install and was identical to the pre-install dump after removal. Narrow/mobile widths, Host restart, browser console capture and authenticated multi-peer/non-owner behavior are listed under Known limitations.
 
+### One-line install from GitHub (recommended)
+
+With the DSH CLI installed, run this in PowerShell or Git Bash:
+
+```powershell
+dsh plugin --profile web add github:ZavionWang/dsh-seatmate#v0.2.0
+```
+
+This installs `dsh-seatmate@0.2.0` into the `web` profile. The package is plain JavaScript with zero dependencies and no install scripts, so no build approval is needed. Restart DSH Web and reload the page, then open any regular conversation: the `Seatmate` pill appears in its header. To pin the exact commit instead of the tag, replace `#v0.2.0` with `#2df3c70e1d832cd7c0bb739842db1418dd74f12e`.
+
 - **Local folder / unpacked release (until an npm release exists):** open DSH → **Plugins** → **Add plugin** → choose the unpacked `dsh-seatmate` package folder (the one containing `package.json`) → enable it if needed → reload or open a new session.
 - **From npm (after publication):** install `dsh-seatmate` into your DSH Web profile with the official DSH plugin flow, then enable it on the Plugins page.
 

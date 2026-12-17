@@ -45,6 +45,16 @@
 
 已在 Windows 11 + Microsoft Edge 的真实 DSH Web UI 中验证主要路径：选择器原地切换已有会话、切主会话自动跟随、手动关闭与头部重开、跟随开关、新建空白会话、明暗主题、英文界面、Plugins 列表/详情。隔离的干净 Profile 用 `DSH_HOME` 临时目录做了 `dsh plugin add/remove` 验证：安装后 dump-config 出现 `dsh-seatmate`，卸载后配置 dump 与安装前完全一致。窄宽/移动端、Host 重启、浏览器 console、多 peer 已认证非 owner 等见「已知限制」。
 
+### 一键安装（从 GitHub，推荐）
+
+装好 DSH CLI 后，在终端执行（PowerShell / Git Bash 通用）：
+
+```powershell
+dsh plugin --profile web add github:ZavionWang/dsh-seatmate#v0.2.0
+```
+
+它会把 `dsh-seatmate@0.2.0` 安装进 `web` profile。插件是纯 JavaScript、零依赖、无安装脚本，不需要构建授权。装完重启 DSH Web 并刷新页面，打开任意普通会话，头部就会出现 `Seatmate` 胶囊。想锁定到精确 commit，可把 `#v0.2.0` 换成 `#2df3c70e1d832cd7c0bb739842db1418dd74f12e`。
+
 - **本地目录 / 解压包（npm 发布前）**：打开 DSH → **Plugins / 插件** → **Add plugin / 添加插件** → 选择解压后的 `dsh-seatmate` 包目录（含 `package.json` 的那一层）→ 如需要则启用 → 刷新或新开会话。
 - **npm 发布后**：按 DSH 插件安装流程，为你的 DSH Web Profile 安装包名 `dsh-seatmate`，再在 Plugins / 插件页启用。
 
