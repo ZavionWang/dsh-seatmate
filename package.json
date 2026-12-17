@@ -1,6 +1,6 @@
 {
   "name": "dsh-seatmate",
-  "version": "0.2.0-rc.6",
+  "version": "0.2.0",
   "type": "module",
   "description": "Seatmate — pin any DSH session in the right sidebar. It stays pinned while you switch main sessions; switch between sessions from Seatmate or create a new blank side session.",
   "license": "MIT",

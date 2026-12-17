@@ -1,8 +1,8 @@
 # Changelog · dsh-seatmate
 
-## 0.2.0-rc.6 — 2026-12-17
+## 0.2.0 — 2026-12-17
 
-### Initial public-ready candidate
+### First stable release
 
 - Standalone DSH plugin named **`dsh-seatmate`** (display name **Seatmate** / 中文「同桌」): pin any regular DSH session in the right sidebar, switch pinned sessions in place, create a new blank side session, follow main sessions, or stay put via the follow switch; manual close is remembered per main session.
 - Package identity: `dsh-seatmate`, repository `https://github.com/ZavionWang/dsh-seatmate`, loader id `dsh-seatmate`, Tab type `dsh-seatmate/companion`, resource address `dsh-resource://dsh-seatmate-side/current`, Host route `POST /api/dsh-seatmate/companion/create`, error code `dsh-seatmate/no-pinned`, localStorage key `dsh-seatmate:companion:v1`.
