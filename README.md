@@ -108,3 +108,7 @@ dsh plugin --profile web add github:ZavionWang/dsh-seatmate#v0.2.0
 ## 许可证
 
 [MIT](LICENSE) © 2026 ZavionWang。
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。

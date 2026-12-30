@@ -108,3 +108,7 @@ After enabling, open any regular conversation; the `Seatmate` pill appears in it
 ## License
 
 [MIT](LICENSE) © 2026 ZavionWang.
+
+## Listing authorization
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display plugin information on that site.
